@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "model": "bert-base-uncased",
+  "best_lr": 3e-05,
+  "best_epoch": 3,
+  "dev_macro_f1": 0.754453186235074,
+  "max_len": 64,
+  "batch_size": 32,
+  "train_size": 19827,
+  "selected_training_s": 996.853520042001,
+  "total_search_s": 2118.155566750007,
+  "inference_batch_s": [
+    8.96682724999846,
+    8.71531858301023,
+    8.447278459003428
+  ],
+  "median_ms_per_tweet": 3.5170777171147014,
+  "device": "mps",
+  "platform": "macOS-15.7-arm64-arm-64bit",
+  "processor": "arm",
+  "python": "3.12.16",
+  "torch": "2.9.1",
+  "transformers": "4.57.3"
+}
