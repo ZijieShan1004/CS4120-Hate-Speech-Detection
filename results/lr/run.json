@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "best_C": 3.0,
+  "dev_macro_f1": 0.748014469228672,
+  "n_features": 96674,
+  "selected_training_s": 5.2636727999997674,
+  "total_search_s": 15.179286099999445,
+  "inference_batch_s": [
+    0.13866079999570502,
+    0.1335938999982318,
+    0.13154760000179522
+  ],
+  "median_ms_per_tweet": 0.0539119854714414,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "python": "3.12.10",
+  "sklearn": "1.8.0",
+  "blas_threads": 1
+}

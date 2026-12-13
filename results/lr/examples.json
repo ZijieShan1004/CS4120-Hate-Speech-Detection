@@ -1,0 +1,248 @@
+[
+  {
+    "id": 354,
+    "gold": "hate_speech",
+    "predicted": "offensive_language",
+    "intercept_gap": 2.0842810341157847,
+    "logit_gap": 0.5812878096209879,
+    "strongest_terms": [
+      {
+        "feature": "word__least i",
+        "contribution": -0.4045490226448159
+      },
+      {
+        "feature": "word__at least",
+        "contribution": -0.32538969953225017
+      },
+      {
+        "feature": "word__cheese",
+        "contribution": 0.20588331481400515
+      },
+      {
+        "feature": "word__least",
+        "contribution": -0.19680179797338931
+      },
+      {
+        "feature": "word__a retard",
+        "contribution": -0.19173118815909831
+      },
+      {
+        "feature": "word__i can",
+        "contribution": -0.18888199965678729
+      },
+      {
+        "feature": "word__usertoken",
+        "contribution": -0.12315359090286615
+      },
+      {
+        "feature": "char__ ja",
+        "contribution": -0.11449657186748942
+      }
+    ]
+  },
+  {
+    "id": 700,
+    "gold": "hate_speech",
+    "predicted": "neither",
+    "intercept_gap": 2.843735608421616,
+    "logit_gap": 1.8405751484484338,
+    "strongest_terms": [
+      {
+        "feature": "word__is trash",
+        "contribution": 0.6001734455680837
+      },
+      {
+        "feature": "word__non",
+        "contribution": -0.4339326353859839
+      },
+      {
+        "feature": "word__live",
+        "contribution": -0.2802710153910173
+      },
+      {
+        "feature": "word__allowed",
+        "contribution": -0.26287188246127835
+      },
+      {
+        "feature": "word__there",
+        "contribution": 0.162629693192888
+      },
+      {
+        "feature": "word__are",
+        "contribution": -0.14118727225790034
+      },
+      {
+        "feature": "word__trash because",
+        "contribution": 0.13437778856631663
+      },
+      {
+        "feature": "word__trash",
+        "contribution": 0.13253551662259228
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "gold": "offensive_language",
+    "predicted": "hate_speech",
+    "intercept_gap": -2.0842810341157847,
+    "logit_gap": 0.6651697622266252,
+    "strongest_terms": [
+      {
+        "feature": "word__like a",
+        "contribution": 0.7406215774201849
+      },
+      {
+        "feature": "word__tranny",
+        "contribution": 0.3365027007364647
+      },
+      {
+        "feature": "word__usertoken she",
+        "contribution": 0.31443765083157404
+      },
+      {
+        "feature": "word__usertoken",
+        "contribution": 0.25013265664398127
+      },
+      {
+        "feature": "char__!!!",
+        "contribution": 0.1913067099255325
+      },
+      {
+        "feature": "word__usertoken usertoken",
+        "contribution": 0.16094990606980275
+      },
+      {
+        "feature": "word__look",
+        "contribution": 0.15111682651850666
+      },
+      {
+        "feature": "char__ !!",
+        "contribution": -0.12042257603027955
+      }
+    ]
+  },
+  {
+    "id": 175,
+    "gold": "offensive_language",
+    "predicted": "neither",
+    "intercept_gap": 0.7594545743058313,
+    "logit_gap": 2.186128801939991,
+    "strongest_terms": [
+      {
+        "feature": "word__charlie",
+        "contribution": 0.7577984223705594
+      },
+      {
+        "feature": "word__fucking",
+        "contribution": -0.3943843544000683
+      },
+      {
+        "feature": "word__usertoken charlie",
+        "contribution": 0.23392052779086117
+      },
+      {
+        "feature": "word__real",
+        "contribution": -0.22591831030841372
+      },
+      {
+        "feature": "char__fuck",
+        "contribution": -0.22564973953767298
+      },
+      {
+        "feature": "char__fuc",
+        "contribution": -0.21714720349056993
+      },
+      {
+        "feature": "word__sheen is",
+        "contribution": -0.21640463274979146
+      },
+      {
+        "feature": "word__urltoken",
+        "contribution": 0.2057871453851862
+      }
+    ]
+  },
+  {
+    "id": 6226,
+    "gold": "neither",
+    "predicted": "hate_speech",
+    "intercept_gap": -2.843735608421616,
+    "logit_gap": 0.0030302523558098926,
+    "strongest_terms": [
+      {
+        "feature": "word__usertoken usertoken",
+        "contribution": 0.31457080351415695
+      },
+      {
+        "feature": "word__there",
+        "contribution": -0.2880199849421529
+      },
+      {
+        "feature": "word__murder",
+        "contribution": 0.2497280107313993
+      },
+      {
+        "feature": "word__ur",
+        "contribution": 0.22621719111633504
+      },
+      {
+        "feature": "word__defend",
+        "contribution": -0.21491943297398766
+      },
+      {
+        "feature": "word__retarded",
+        "contribution": 0.20902310131544052
+      },
+      {
+        "feature": "word__laws",
+        "contribution": -0.1492880072224066
+      },
+      {
+        "feature": "word__no one",
+        "contribution": -0.13715507432101387
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "gold": "neither",
+    "predicted": "offensive_language",
+    "intercept_gap": -0.7594545743058313,
+    "logit_gap": 3.8856387888276274,
+    "strongest_terms": [
+      {
+        "feature": "word__pussy",
+        "contribution": 1.0077949895822345
+      },
+      {
+        "feature": "word__shit",
+        "contribution": 0.8725649611245855
+      },
+      {
+        "feature": "char__puss",
+        "contribution": 0.2048628625380676
+      },
+      {
+        "feature": "char__uss",
+        "contribution": 0.2013168873965953
+      },
+      {
+        "feature": "char__shit",
+        "contribution": 0.20093497680845698
+      },
+      {
+        "feature": "char__pus",
+        "contribution": 0.19613381960249923
+      },
+      {
+        "feature": "char__ shit",
+        "contribution": 0.19480306232323236
+      },
+      {
+        "feature": "char__ puss",
+        "contribution": 0.19368084900020094
+      }
+    ]
+  }
+]

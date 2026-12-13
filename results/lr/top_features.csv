@@ -1,0 +1,61 @@
+class,feature,weight
+hate_speech,char__fag,3.8648089918182364
+hate_speech,word__white trash,3.4338932383730705
+hate_speech,char__nig,3.125341198244286
+hate_speech,char__ fag,3.0854633369297204
+hate_speech,char__ nig,3.073259945155781
+hate_speech,char__nigg,2.939643023284287
+hate_speech,char__ ni,2.7558570025823026
+hate_speech,char__ nigg,2.738882775294729
+hate_speech,word__be hoes,2.6625343597134594
+hate_speech,word__fag,2.624868859457439
+hate_speech,word__niggers,2.5682580199777263
+hate_speech,word__eating,2.482170430681989
+hate_speech,char__igg,2.470454254318092
+hate_speech,word__fags,2.47031921175572
+hate_speech,word__dyke,2.468566891395121
+hate_speech,word__faggot,2.4658444470156393
+hate_speech,word__kill,2.3765473630679526
+hate_speech,word__queer,2.3281322902691843
+hate_speech,word__ass,2.307925242331853
+hate_speech,word__jew,2.244818497382269
+offensive_language,word__bitch,6.578027876890842
+offensive_language,word__hoes,5.034520193238109
+offensive_language,word__pussy,4.281237991427049
+offensive_language,word__bitches,4.120205497474478
+offensive_language,word__hoe,3.968536784043509
+offensive_language,char__bit,3.6415639238241257
+offensive_language,char__bitc,3.6128743762451636
+offensive_language,char__bitch,3.612687123435512
+offensive_language,char__itch,3.5325832247488838
+offensive_language,char__itc,3.5178084115952397
+offensive_language,char__ bit,3.4531125251132244
+offensive_language,char__ bitc,3.438187912839042
+offensive_language,char__tch,3.4058179807550277
+offensive_language,char__ hoe,2.792306684566288
+offensive_language,char__ bi,2.7183100089233396
+offensive_language,char__ “ ,2.7133436347922535
+offensive_language,char__hoe,2.6445116098340273
+offensive_language,word__shit,2.621762051229845
+offensive_language,word__usertoken lol,2.6210472982140596
+offensive_language,word__a hoe,2.5717097618765963
+neither,word__bird,3.268328229153173
+neither,word__yellow,2.850787231939082
+neither,char__bird,2.202738086602615
+neither,word__yankees,2.1761671303773693
+neither,char__ird,2.1611591531726853
+neither,char__ bird,2.146127734879218
+neither,char__ bir,2.123862246793457
+neither,char__bir,2.092608964389033
+neither,word__birds,2.0289247824143444
+neither,word__charlie,2.0202179976794348
+neither,word__mock,1.9168288874063468
+neither,word__sole,1.8048928577251602
+neither,word__nip,1.7927051669485456
+neither,char__nke,1.7203818528276342
+neither,word__im a,1.706755874491848
+neither,word__colored,1.6323225574242342
+neither,word__np,1.603555540894807
+neither,word__be ghetto,1.5850410775763286
+neither,word__frustration,1.575665331299533
+neither,word__the trash,1.5676326362819712
