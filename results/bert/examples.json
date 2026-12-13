@@ -1,0 +1,62 @@
+[
+  {
+    "id": 354,
+    "gold": "hate_speech",
+    "predicted": "offensive_language",
+    "probabilities": {
+      "hate_speech": 0.07319846749305725,
+      "offensive_language": 0.8847253322601318,
+      "neither": 0.04207625985145569
+    }
+  },
+  {
+    "id": 6082,
+    "gold": "hate_speech",
+    "predicted": "neither",
+    "probabilities": {
+      "hate_speech": 0.007754254620522261,
+      "offensive_language": 0.005805649794638157,
+      "neither": 0.986440122127533
+    }
+  },
+  {
+    "id": 3,
+    "gold": "offensive_language",
+    "predicted": "hate_speech",
+    "probabilities": {
+      "hate_speech": 0.5205044150352478,
+      "offensive_language": 0.47731390595436096,
+      "neither": 0.0021816983353346586
+    }
+  },
+  {
+    "id": 569,
+    "gold": "offensive_language",
+    "predicted": "neither",
+    "probabilities": {
+      "hate_speech": 0.001360097317956388,
+      "offensive_language": 0.009095515124499798,
+      "neither": 0.9895443320274353
+    }
+  },
+  {
+    "id": 687,
+    "gold": "neither",
+    "predicted": "hate_speech",
+    "probabilities": {
+      "hate_speech": 0.7686925530433655,
+      "offensive_language": 0.04181072860956192,
+      "neither": 0.18949677050113678
+    }
+  },
+  {
+    "id": 120,
+    "gold": "neither",
+    "predicted": "offensive_language",
+    "probabilities": {
+      "hate_speech": 0.005104045383632183,
+      "offensive_language": 0.9886094331741333,
+      "neither": 0.006286557763814926
+    }
+  }
+]
