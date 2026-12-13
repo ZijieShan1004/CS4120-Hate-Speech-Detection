@@ -1,4 +1,5 @@
 """Run with python -m unittest -v after training."""
+import json
 import unittest
 import joblib
 import pandas as pd
@@ -27,3 +28,20 @@ class ProjectTests(unittest.TestCase):
         self.assertFalse(((aligned.pred != aligned.pred_masked) & ~aligned.matched).any())
         with self.assertRaises(ValueError):
             align(test, preds.iloc[:-1])
+
+    @unittest.skipUnless((DATA / "local/bert").exists(), "BERT checkpoint not trained locally")
+    def test_bert_replay(self):
+        from train_bert import predict, pick_device
+        from transformers import AutoModelForSequenceClassification, AutoTokenizer
+        import argparse
+        run = json.loads((ROOT / "results/bert/run.json").read_text())
+        args = argparse.Namespace(batch_size=run["batch_size"], max_len=run["max_len"])
+        test = pd.read_csv(DATA / "local/test.csv")
+        aligned = align(test, pd.read_csv(ROOT / "results/bert/predictions.csv"))
+        device = pick_device()
+        tokenizer = AutoTokenizer.from_pretrained(DATA / "local/bert")
+        model = AutoModelForSequenceClassification.from_pretrained(DATA / "local/bert").to(device)
+        for field, target in [("text", "pred"), ("masked_text", "pred_masked")]:
+            pred = predict(model, test[field], tokenizer, args, device).argmax(1)
+            # GPU kernels can differ in the last bits, so allow a near-tie or two to flip.
+            self.assertLessEqual((pred != aligned[target].to_numpy()).sum(), 2)
