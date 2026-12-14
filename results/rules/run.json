@@ -1,0 +1,17 @@
+{
+  "hate_categories": [
+    "om",
+    "ps"
+  ],
+  "lexicon_level": "conservative",
+  "setup_s": 0.06398710003122687,
+  "inference_batch_s": [
+    0.40367639996111393,
+    0.3500781999900937,
+    0.3385408000322059
+  ],
+  "median_ms_per_tweet": 0.14127449555693855,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 189 Stepping 1, GenuineIntel",
+  "python": "3.14.2"
+}

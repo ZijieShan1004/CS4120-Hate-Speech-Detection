@@ -12,6 +12,7 @@ Windows PowerShell:
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe train_lr.py
+.\.venv\Scripts\python.exe train_rules.py
 .\.venv\Scripts\python.exe -m unittest -v
 .\.venv\Scripts\python.exe compare.py
 ```
@@ -23,6 +24,7 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python train_lr.py
+python train_rules.py
 python -m unittest -v
 python compare.py
 ```

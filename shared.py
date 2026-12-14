@@ -50,14 +50,16 @@ def clean(text):
     return " ".join(text.split())
 
 
+def term_pattern(terms):
+    words = sorted({t.strip() for t in terms if t.strip()}, key=lambda t: (-len(t), t))
+    return re.compile(r"(?<!\w)(?:" + "|".join(map(re.escape, words)) + r")(?!\w)", re.I)
+
 def keyword_pattern():
     lex = pd.read_csv(get_file("hurtlex_EN.tsv"), sep="\t")
     terms = set(lex.loc[lex.level == "conservative", "lemma"].dropna().str.lower())
     terms.update((DATA / "identity_terms.txt").read_text(encoding="utf8").splitlines())
     # Longer phrases take priority. Word boundaries also match a hashtag's body.
-    words = sorted({t.strip() for t in terms if t.strip()}, key=lambda t: (-len(t), t))
-    return re.compile(r"(?<!\w)(?:" + "|".join(map(re.escape, words)) + r")(?!\w)", re.I)
-
+    return term_pattern(terms)
 
 def assign_split(df):
     # Keep identical model inputs together, including tweets differing only in handles.

@@ -3,8 +3,9 @@ import json
 import unittest
 import joblib
 import pandas as pd
-from shared import clean, ROOT, DATA, LABELS
+from shared import clean, get_file, ROOT, DATA, LABELS
 from evaluate import align
+from train_rules import RuleClassifier
 
 
 class ProjectTests(unittest.TestCase):
@@ -28,6 +29,37 @@ class ProjectTests(unittest.TestCase):
         self.assertFalse(((aligned.pred != aligned.pred_masked) & ~aligned.matched).any())
         with self.assertRaises(ValueError):
             align(test, preds.iloc[:-1])
+
+    def test_rules(self):
+        lexicon = pd.DataFrame([
+            ("identity slur", "ps", "conservative"),
+            ("orientation slur", "om", "conservative"),
+            ("rude", "cds", "conservative"),
+            ("nan", "cds", "conservative"),
+            ("masktoken", "cds", "conservative"),
+            ("inclusiveonly", "ps", "inclusive"),
+            ("overlap", "cds", "conservative"),
+            ("overlap", "ddf", "conservative"),
+        ], columns=["lemma", "category", "level"])
+        model = RuleClassifier(lexicon, ["group", "group member"])
+        texts = ["IDENTITY SLUR!", "orientation slur", "rude group", "rude", "group",
+                 "prudent", "inclusiveonly", "overlap", "rude group member",
+                 "MASKTOKEN rude", "MASKTOKEN"]
+        self.assertEqual(model.predict(texts).tolist(), [0, 0, 0, 1, 2, 2, 2, 1, 0, 1, 2])
+        self.assertEqual(model.predict([float("nan"), pd.NA, None, "nan"]).tolist(), [2, 2, 2, 1])
+
+    @unittest.skipUnless((ROOT / "results/rules/predictions.csv").exists(),
+                         "Rules predictions not generated locally")
+    def test_rules_replay(self):
+        test = pd.read_csv(DATA / "local/test.csv", keep_default_na=False)
+        preds = pd.read_csv(ROOT / "results/rules/predictions.csv")
+        aligned = align(test, preds.iloc[::-1])
+        lexicon = pd.read_csv(get_file("hurtlex_EN.tsv"), sep="\t")
+        identity_terms = (DATA / "identity_terms.txt").read_text(encoding="utf8").splitlines()
+        model = RuleClassifier(lexicon, identity_terms)
+        for field, target in [("text", "pred"), ("masked_text", "pred_masked")]:
+            self.assertTrue((model.predict(test[field]) == aligned[target].to_numpy()).all())
+        self.assertFalse(((aligned.pred != aligned.pred_masked) & ~aligned.matched).any())
 
     @unittest.skipUnless((DATA / "local/bert").exists(), "BERT checkpoint not trained locally")
     def test_bert_replay(self):
